@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap');
+
+/* Strict grey/black palette — no colors except sentiment indicators */
+:root {
+  --black:    #080808;          /* Page background */
+  --gray-900: #111111;          /* Card background */
+  --gray-800: #1a1a1a;          /* Elevated card */
+  --gray-700: #242424;          /* Input / tag bg */
+  --gray-600: #2e2e2e;          /* Borders */
+  --gray-400: #666666;          /* Muted text */
+  --gray-200: #aaaaaa;          /* Secondary text */
+  --white:    #f0f0f0;          /* Primary text */
+
+  /* Sentiment only — these are the ONLY accent colors */
+  --bull:     #e8e8e8;          /* Bullish = light (not green, stays mono) */
+  --bear:     #555555;          /* Bearish = dark grey */
+  --neutral:  #888888;          /* Neutral = mid grey */
+
+  --font-sans: 'IBM Plex Sans', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;   /* Tickers + numbers ke liye */
+  --radius:    8px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Minimal scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-thumb { background: var(--gray-600); }
+
+/* Reusable card */
+.card {
+  background: var(--gray-900);
+  border: 1px solid var(--gray-600);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+/* Mono text for numbers/tickers */
+.mono { font-family: var(--font-mono); }
+
+/* Sentiment color helpers */
+.bull  { color: var(--bull); }
+.bear  { color: var(--bear); }
+.neut  { color: var(--neutral); }
+
+/* Divider */
+hr { border: none; border-top: 1px solid var(--gray-600); margin: 16px 0; }
